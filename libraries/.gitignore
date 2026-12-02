@@ -1,0 +1,9 @@
+# 1. Ignore everything by default
+*
+
+# 2. Un-ignore all directories so Git can traverse them
+!*/
+
+# 3. Un-ignore your desired file extensions
+!*.js
+!*.wasm
